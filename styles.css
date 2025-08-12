@@ -1,0 +1,58 @@
+.conteiner {
+    display: grid;
+    grid-template-columns: repeat(3, 380px);
+    grid-template-rows: repeat(3, auto);
+    gap: 20px;
+    justify-items: center;
+    justify-content: center;
+    margin: 0 auto;;
+}
+
+.card {
+    width: 380px;
+    height: 582px;
+    border: 1px solid gray;
+    border-radius: 8px;
+}
+
+.box1 {
+    padding: 50px 89px 50px 44px;
+}
+
+.title {
+    color: #2E363E;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 143%;
+    margin-bottom: 12px;
+}
+
+.discription {
+    color: #2E363E;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 150%;
+    margin-bottom: 24px;
+}
+
+.cost {
+    color: #434B53;
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 150%;
+    margin-bottom: 14px;
+}
+
+.btn {
+    background-color: #FED84C;
+    color: #2E363E;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 152%;
+    margin-bottom: 14px;
+    width: 163px;
+    height: 68px;
+    border: none;
+    border-radius: 8px;
+    padding: 20px 40px;
+}
