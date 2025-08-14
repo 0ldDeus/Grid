@@ -5,14 +5,15 @@
     gap: 20px;
     justify-items: center;
     justify-content: center;
-    margin: 0 auto;;
+    margin: 0 auto;
 }
 
 .card {
     width: 380px;
     height: 582px;
-    border: 1px solid gray;
+    border: 1px solid #F2F6FA;
     border-radius: 8px;
+    box-shadow: #C2C6D00F;
 }
 
 .box1 {
